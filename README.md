@@ -6,7 +6,8 @@ Researcher at the University of Parma, member of the [**QSLab – Quantum Softwa
 <!-- Replace ORG and REPO with the real names; adjust the role line for each project -->
 
 | Project | Description | 
-|---|---|---|
+
+
 | [qslab-unipr/CL-PPO_QSP](https://github.com/qslab-unipr/CL-PPO_QSP) | Code for the paper "Curriculum Learning-Based Agent for Approximate Quantum State Preparation"  | 
 
 | [qslab-unipr/aquaman-qnn-design](https://github.com/qslab-unipr/aquaman-qnn-design) | Code for the paper "Impact of Single Rotations and Entanglement Topologies in Quantum Neural Networks" |
